@@ -1,0 +1,4 @@
+1779604776s 1 https://dandiarchive.s3.amazonaws.com/zarr/3805abb8-8d36-407e-8cf5-c5779b926be9/sorting/spikes/sample_index/.zarray?versionId=LHfwnfcitx9IwXj5zA4ATF0sZrqAbW4L
+1779604776s 1 https://api.dandiarchive.org/api/zarr/3805abb8-8d36-407e-8cf5-c5779b926be9/files?prefix=sorting%2Fspikes%2Fsample_index%2F.zarray&download=true
+1779604776s 1 https://dandiarchive.s3.amazonaws.com/zarr/3805abb8-8d36-407e-8cf5-c5779b926be9/sorting/spikes/unit_index/.zarray?versionId=rYfEVp9wEQaDGyaC9aev0CqFvbJg_8gS
+1779604776s 1 https://api.dandiarchive.org/api/zarr/3805abb8-8d36-407e-8cf5-c5779b926be9/files?prefix=sorting%2Fspikes%2Funit_index%2F.zarray&download=true
